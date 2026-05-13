@@ -1,0 +1,8 @@
+name: a0_localai
+title: A0 LocalAI
+description: Adds LocalAI as an OpenAI-compatible LLM provider for chat and embedding models.
+version: 0.1.0
+always_enabled: false
+settings_sections: []
+per_project_config: false
+per_agent_config: false

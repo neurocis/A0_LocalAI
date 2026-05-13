@@ -1,0 +1,28 @@
+# LocalAI OpenAI-compatible provider definitions for Agent Zero.
+#
+# Mirrors the core "Other OpenAI compatible" provider shape, but titled
+# specifically for LocalAI. No api_base is set here on purpose — the user
+# supplies the LocalAI endpoint per-model via the Model Configuration UI
+# (same way the generic "Other" provider works).
+#
+# custom_llm_provider: openai tells LiteLLM to treat any model name as an
+# OpenAI-compatible call (otherwise unknown LocalAI model ids fail registry
+# lookup with: "LLM Provider NOT provided").
+
+chat:
+  localai:
+    name: LocalAI
+    litellm_provider: openai
+    models_list:
+      endpoint_url: "/models"
+    kwargs:
+      custom_llm_provider: openai
+
+embedding:
+  localai:
+    name: LocalAI
+    litellm_provider: openai
+    models_list:
+      endpoint_url: "/models"
+    kwargs:
+      custom_llm_provider: openai

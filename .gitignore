@@ -1,0 +1,17 @@
+# Agent Zero project/runtime state
+.a0proj/
+
+# Python/runtime artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.env
+.venv/
+venv/
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
